@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  literature-app:
+    build: .
+    container_name: yandex_gpt_literature_app
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      # Сохраняем базу данных SQLite между перезапусками контейнера
+      - ./data:/app/data
+    restart: unless-stopped
