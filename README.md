@@ -25,3 +25,17 @@
     ├── 1_📚_Рекомендация_литературы.py
     ├── 2_📊_Результаты_и_аналитика.py
     └── 3_⚙️_Управление_базой_знаний.py
+Для локального разворачивания необходимо клонировать репозиторий
+Создать файл .env
+# Получите API-ключ и ID каталога в Яндекс Облаке (https://console.cloud.yandex.ru/)
+YC_API_KEY=your_yandex_cloud_api_key_here
+YC_FOLDER_ID=your_yandex_cloud_folder_id_here
+
+Создайте и активируйте виртуальное окружение:
+python -m venv venv
+source venv/bin/activate  # Для Windows: venv\Scripts\activate
+
+Установите зависимости
+pip install -r requirements.txt
+
+Запустите приложение
